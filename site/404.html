@@ -11,6 +11,12 @@
 <link rel="preload" href="/assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/fraunces-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
+<!-- Self-hosted OpenPanel analytics (dashboard: https://analytics.khaisa.studio). Client id is public; the server only accepts this site's domain. -->
+<script>
+  window.op=window.op||function(){var n=[];return new Proxy(function(){arguments.length&&n.push([].slice.call(arguments))},{get:function(t,r){return"q"===r?n:function(){n.push([r].concat([].slice.call(arguments)))}},has:function(t,r){return"q"===r}})}();
+  window.op('init',{apiUrl:'https://o.khaisa.studio/in',clientId:'a223d289-ffdc-496c-af61-82ed5845857f',trackScreenViews:true,trackOutgoingLinks:true,trackAttributes:true});
+</script>
+<script src="https://o.khaisa.studio/s.js" defer async></script>
 </head>
 <body>
 
